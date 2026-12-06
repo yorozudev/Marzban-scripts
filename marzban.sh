@@ -474,7 +474,7 @@ main() {
         update) update_command "$@" ;;
         up) require_installed; start_panel ;;
         down) require_installed; compose down ;;
-        restart) require_installed; compose restart; compose ps ;;
+        restart) require_installed; compose up -d; compose ps ;;
         status) status_command "$@" ;;
         logs) logs_command "$@" ;;
         cli) cli_command "$@" ;;

@@ -335,7 +335,7 @@ main() {
         update) update_command "$@" ;;
         up) require_installed; compose up -d; compose ps ;;
         down) require_installed; compose down ;;
-        restart) require_installed; compose restart; compose ps ;;
+        restart) require_installed; compose up -d; compose ps ;;
         status) require_installed; compose ps ;;
         logs) logs_command "$@" ;;
         edit) require_installed; edit_file "$COMPOSE_FILE" ;;
